@@ -1,266 +1,248 @@
-&#x20;\<!-- ═══════════════ PROFILE HEADER ═══════════════ -->
+&#x20;\<!-- Animated Header -->
 
-\<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0067ff,100:00eaff&height=180&section=header&text=Niraj%20Kumar%20Thakur&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=0:0067ff,100:00eaff\&height=180\&section=header\&text=Niraj%20Kumar%20Thakur\&fontSize=38\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35)" width="100%"/>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=200&color=0:020617,50:075985,100:06b6d4&text=NIRAJ%20KUMAR%20THAKUR&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=ENGINEERING%20THE%20FUTURE%20WITH%20CODE&descSize=15&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=200\&color=0:020617,50:075985,100:06b6d4\&text=NIRAJ%20KUMAR%20THAKUR\&fontSize=38\&fontColor=ffffff\&fontAlignY=38\&desc=ENGINEERING%20THE%20FUTURE%20WITH%20CODE\&descSize=15\&descAlignY=58\&animation=fadeIn)"/>
+\<h1 align="center">Hey 👋, I'm Niraj Kumar Thakur\</h1>
 
-# 👋 Hey, I'm Niraj Kumar Thakur
+\<h3 align="center">
+&#x20; Full-Stack Developer | Backend Engineer | DevOps & AI Enthusiast
+\</h3>
 
-### Full-Stack Developer | Backend & AI Engineer | DevOps Enthusiast
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00CFFF&center=true&vCenter=true&width=800&lines=Building+Scalable+Backend+Applications;Spring+Boot+%7C+FastAPI+%7C+Microservices;Exploring+AI+Agents+with+LangGraph;Learning+Docker+%7C+Kubernetes+%7C+AWS;Turning+Ideas+Into+Real+World+Projects](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00CFFF\&center=true\&vCenter=true\&width=800\&lines=Building+Scalable+Backend+Applications;Spring+Boot+%7C+FastAPI+%7C+Microservices;Exploring+AI+Agents+with+LangGraph;Learning+Docker+%7C+Kubernetes+%7C+AWS;Turning+Ideas+Into+Real+World+Projects)" />
+\</p>
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Building+Scalable+Backend+Applications;Designing+Microservices+Architectures;Developing+AI+Agents+with+LangGraph;Building+LLM+Applications+with+LangChain;Automating+Deployments+with+CI%2FCD;Turning+Ideas+Into+Real+World+Solutions](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=750\&lines=Building+Scalable+Backend+Applications;Designing+Microservices+Architectures;Developing+AI+Agents+with+LangGraph;Building+LLM+Applications+with+LangChain;Automating+Deployments+with+CI%2FCD;Turning+Ideas+Into+Real+World+Solutions)" />
-
-\<br/>
-
-\<a href="[https://github.com/Kala1432](https://github.com/Kala1432)">
-\<img src="[https://img.shields.io/badge/GitHub-Kala1432-0f172a?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Kala1432-0f172a?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="mailto\:nirajkumarthakur1432\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact%20Me-0f172a?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/Email-Contact%20Me-0f172a?style=for-the-badge\&logo=gmail\&logoColor=EA4335)"/>
-\</a>
-
-\<img src="[https://komarev.com/ghpvc/?username=Kala1432&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Kala1432\&style=for-the-badge\&color=0891b2\&label=PROFILE+VIEWS)"/>
-
-\</div>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Kala1432&label=Profile%20Views&color=00bfff&style=flat](https://komarev.com/ghpvc/?username=Kala1432\&label=Profile%20Views\&color=00bfff\&style=flat)" />
+&#x20; \<img src="[https://img.shields.io/github/followers/Kala1432?label=Followers&style=social](https://img.shields.io/github/followers/Kala1432?label=Followers\&style=social)" />
+\</p>
 
 ---
 
 ## 🚀 About Me
 
-I'm a Computer Science Engineering student passionate about building scalable applications, backend systems, intelligent AI solutions, and automated deployment pipelines.
+🎓 B.Tech Computer Science Engineering Student at **CMR Institute of Technology**.
 
-I enjoy understanding how software works behind the scenes — from API requests and database interactions to distributed systems, cloud infrastructure, and AI agent workflows.
+💻 I enjoy building full-stack applications, designing backend architectures, and exploring modern software engineering technologies.
 
-- 🎓 B.Tech Computer Science Engineering — CMR Institute of Technology.
-- 💻 Backend Development with Spring Boot, Django and FastAPI.
-- 🌐 Frontend Development with React.js.
-- 🧠 AI Engineering with LangChain, LangGraph and LLMs.
-- ☁️ DevOps and Cloud Engineering with Docker, Kubernetes and AWS.
-- 🏗️ Interested in Microservices, System Design and Distributed Architecture.
-- 🎯 Career Focus: Backend & AI Engineering | DevOps | Cloud | Distributed Systems.
+🧠 My interests include Backend Development, Microservices Architecture, DevOps, Cloud Computing, and Artificial Intelligence.
 
-**My mindset:** Learn deeply, build practically, and engineer solutions that solve real-world problems.
+- 🔭 Building projects using **Spring Boot, React, Django, and FastAPI**.
+- 🌱 Exploring **LangChain, LangGraph, LLMs, and AI Agent Workflows**.
+- ⚙️ Learning **Docker, Kubernetes, CI/CD, AWS, and Linux**.
+- 🏗️ Interested in scalable architectures, REST APIs, authentication, and distributed systems.
+- 🤖 Exploring how to build intelligent AI-powered applications.
+- 🎯 Career Goal: Become a skilled **DevOps / Cloud / AI Engineer**.
+- 📫 Reach me at: [**nirajkumarthakur1432@gmail.com**](mailto\:nirajkumarthakur1432@gmail.com)
 
 ---
 
-## ⚡ Technology Arsenal
+## 💻 Technical Skills
 
-### 💻 Programming Languages
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=java,python,javascript,kotlin&theme=dark](https://skillicons.dev/icons?i=java,python,javascript,kotlin\&theme=dark)"/>
-\</p>
-
-### 🌐 Frontend Engineering
+### 👨‍💻 Programming Languages
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=react,html,css,bootstrap&theme=dark](https://skillicons.dev/icons?i=react,html,css,bootstrap\&theme=dark)"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,javascript,kotlin](https://skillicons.dev/icons?i=java,python,javascript,kotlin)" />
 \</p>
 
-### ⚙️ Backend Engineering
+### 🌐 Frontend Development
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=spring,django,fastapi,nodejs&theme=dark](https://skillicons.dev/icons?i=spring,django,fastapi,nodejs\&theme=dark)"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,html,css,bootstrap,js](https://skillicons.dev/icons?i=react,html,css,bootstrap,js)" />
 \</p>
 
-- Spring Boot & REST API Development
-- FastAPI & Django
-- Authentication and Authorization
+### ⚙️ Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=spring,django,fastapi,nodejs](https://skillicons.dev/icons?i=spring,django,fastapi,nodejs)" />
+\</p>
+
+- Spring Boot
+- FastAPI
+- Django
+- REST API Development
+- Authentication & Authorization
 - JWT Authentication
-- Object-Oriented Programming
-- SOLID Principles & Dependency Injection
 - Microservices Architecture
+- Object-Oriented Programming (OOP)
+- SOLID Principles
+- Dependency Injection
 
-### 🤖 Artificial Intelligence & LLM Engineering
+### 🤖 AI & LLM Engineering
 
 \<p>
-\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Ollama-111827?style=for-the-badge&logoColor=white](https://img.shields.io/badge/Ollama-111827?style=for-the-badge\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge\&logo=openai\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/LLMs-412991?style=for-the-badge\&logo=openai\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logoColor=white](https://img.shields.io/badge/Ollama-000000?style=for-the-badge\&logoColor=white)"/>
 \</p>
 
 - Large Language Models (LLMs)
-- LangChain – LLM Integration and Tools
-- LangGraph – AI Agents and Workflow Orchestration
+- LangChain – LLM Integration
+- LangGraph – Stateful AI Agent Workflows
 - Prompt Engineering
-- Local LLM Execution using Ollama
-- AI-powered Application Development
+- AI Application Development
+- Exploring Local LLMs with Ollama
+- AI-powered Backend Applications
+- Python-based AI Integration
 
-### 🗄️ Database Technologies
+### 🗄️ Databases
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb,postgres\&theme=dark)"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres](https://skillicons.dev/icons?i=mysql,mongodb,postgres)" />
 \</p>
 
 - MySQL
 - MongoDB
 - PostgreSQL
-- SQL & Database Design
+- Database Design
+- SQL Queries
+- ORM Concepts
 
-### ☁️ DevOps, Cloud & Infrastructure
+### ☁️ DevOps & Cloud Engineering
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,githubactions,git,github&theme=dark](https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,githubactions,git,github\&theme=dark)"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,git,github,githubactions](https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,git,github,githubactions)" />
 \</p>
 
 - Docker & Containerization
-- Kubernetes & Container Orchestration
-- AWS Cloud Infrastructure
-- Amazon EC2
-- CI/CD Automation
+- Kubernetes (Learning)
+- AWS EC2
+- CI/CD Pipelines
 - GitHub Actions
 - Linux & Shell Commands
-- Cloud Application Deployment
+- Git & GitHub
+- Cloud Deployment
+- Environment Configuration
+- Application Deployment
 
-### 🛠️ Development Tools
+### 🛠️ Tools & Development Environment
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=vscode,idea,pycharm,postman,maven,gradle,bash&theme=dark](https://skillicons.dev/icons?i=vscode,idea,pycharm,postman,maven,gradle,bash\&theme=dark)"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,idea,pycharm,postman,maven,gradle,bash](https://skillicons.dev/icons?i=vscode,idea,pycharm,postman,maven,gradle,bash)" />
 \</p>
 
 ---
 
-## 🏗️ Featured Engineering Projects
+## 🏗️ Featured Projects
 
-### 01. 🤖 Natural CI/CD Pipeline with AI
+### 1. Natural CI/CD Pipeline with AI
 
-**AI + DevOps + Cloud Automation**
+**Technologies:** GitHub Actions, Docker, AWS EC2, Python, AI
 
-\<a href="[https://github.com/Kala1432/Natural-CI-CD-Pipeline-AI](https://github.com/Kala1432/Natural-CI-CD-Pipeline-AI)">
-\<img src="[https://img.shields.io/badge/VIEW%20PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20PROJECT-0F172A?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+- Working on an AI-assisted CI/CD pipeline.
+- Automating application build and deployment workflows.
+- Integrating GitHub Actions with cloud deployment.
+- Exploring intelligent automation in DevOps.
 
-**Tech Stack:** Python | GitHub Actions | Docker | AWS EC2 | AI
+🔗 Repository: [Natural CI/CD Pipeline AI](https://github.com/Kala1432/Natural-CI-CD-Pipeline-AI)
 
-- AI-assisted CI/CD pipeline development.
-- Automated build and deployment workflows.
-- GitHub Actions integration.
-- Cloud deployment using AWS EC2.
+### 2. Shipping Tracker – Microservices Architecture
 
-### 02. 📦 Shipping Tracker – Microservices Application
+**Technologies:** Spring Boot, React, MySQL, Docker, Microservices
 
-**Distributed Backend Architecture**
-
-**Tech Stack:** Spring Boot | React | MySQL | Docker | Microservices
-
-- Shipment creation and tracking.
-- Admin and User authentication.
+- Shipment creation and real-time tracking.
+- Admin and User role-based authentication.
 - Shipment status management.
-- Service-based backend architecture.
-- Scalable application design.
+- REST API-based backend architecture.
+- Exploring scalable service communication.
 
-### 03. 🍃 Food Bank Store Management
+### 3. Food Bank Store Management System
 
-**Full-Stack Inventory Management**
-
-**Tech Stack:** Spring Boot | Thymeleaf | Bootstrap | MySQL
+**Technologies:** Spring Boot, Thymeleaf, Bootstrap, MySQL
 
 - Food inventory management.
-- CRUD operations.
-- Database integration.
-- Trigger logging and inventory monitoring.
+- Add, update, and delete food records.
+- Database integration with Spring Data JPA.
+- Trigger logs and inventory tracking.
+- Server-side rendering using Thymeleaf.
 
-### 04. 🌍 FirstGeo – Django Web Application
+### 4. FirstGeo – Django Web Application
 
-**Backend Development & Cloud Deployment**
+**Technologies:** Python, Django, MySQL, PostgreSQL, Render
 
-**Tech Stack:** Python | Django | MySQL | PostgreSQL | Render
+- Developed a Django-based web application.
+- Worked with database configuration and deployment.
+- Configured production environment and hosting.
+- Explored application deployment using Render.
 
-- Django application development.
-- Database configuration.
-- Production environment setup.
-- Cloud hosting and deployment.
+### 5. AI Morning Brief Assistant
 
-### 05. 🧠 AI Morning Brief Assistant
+**Technologies:** Python, FastAPI, LangGraph, LangChain, LLMs
 
-**AI Agent & Intelligent Task Management**
-
-**Tech Stack:** Python | FastAPI | LangChain | LangGraph | Ollama
-
-- AI-powered personal assistant.
-- Daily task organization.
-- Intelligent message analysis.
-- LangGraph-based agent workflows.
-- Local LLM integration using Ollama.
+- Exploring an AI-powered personal assistant.
+- Designed around LangGraph agent workflows.
+- Aims to organize daily tasks and identify important messages.
+- Exploring LLM-powered task analysis and intelligent automation.
 
 ---
 
-## 🧩 Engineering Knowledge
+## 🧠 Currently Learning
 
-| Domain         | Technologies & Concepts              |
-| -------------- | ------------------------------------ |
-| Backend        | Spring Boot, Django, FastAPI         |
-| Frontend       | React.js, JavaScript, Bootstrap      |
-| AI Engineering | LangChain, LangGraph, LLMs, Ollama   |
-| Databases      | MySQL, MongoDB, PostgreSQL           |
-| DevOps         | Docker, Kubernetes, CI/CD            |
-| Cloud          | AWS, EC2                             |
-| Architecture   | Microservices, REST APIs             |
-| Engineering    | OOP, SOLID, System Design            |
-| Automation     | GitHub Actions, Deployment Pipelines |
-
----
-
-## 📊 GitHub Performance
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Kala1432&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Kala1432\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
-
-\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Kala1432&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Kala1432\&theme=tokyonight\&hide_border=true)"/>
-
-\<br/>
-
-\<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Kala1432&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Kala1432\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-
-\</div>
+| Technology    | Learning Focus                           |
+| ------------- | ---------------------------------------- |
+| LangChain     | LLM integration and tools                |
+| LangGraph     | AI agents and workflow orchestration     |
+| FastAPI       | Backend architecture and API development |
+| Ollama        | Local LLM execution                      |
+| Docker        | Containerization                         |
+| Kubernetes    | Container orchestration                  |
+| AWS           | Cloud infrastructure                     |
+| Microservices | Distributed system design                |
+| CI/CD         | Automated build and deployment           |
+| System Design | Scalable backend architecture            |
 
 ---
 
-## 🏆 GitHub Achievements
+## 📊 GitHub Analytics
 
-\<div align="center">
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Kala1432&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Kala1432\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+&#x20; \<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Kala1432&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Kala1432\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=Kala1432&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Kala1432\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=8\&row=1\&column=6)"/>
-
-\</div>
-
----
-
-## 💭 My Engineering Philosophy
-
-\<div align="center">
-
-### "Great engineers don't just write code. They design systems, solve problems, and build solutions that scale."
-
-**BUILD. AUTOMATE. INNOVATE. REPEAT.** 🚀
-
-\</div>
+\<p align="center">
+&#x20; \<img width="50%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Kala1432&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Kala1432\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
-## 🤝 Let's Connect & Collaborate
+## 🏆 GitHub Trophies
 
-\<div align="center">
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=Kala1432&theme=tokyonight&no-frame=true&row=1&column=7](https://github-profile-trophy.vercel.app/?username=Kala1432\&theme=tokyonight\&no-frame=true\&row=1\&column=7)" />
+\</p>
 
-\<a href="[https://github.com/Kala1432](https://github.com/Kala1432)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+---
 
-\<a href="mailto\:nirajkumarthakur1432\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
+## 💡 My Engineering Philosophy
 
-\<a href="[https://linkedin.com/in/YOUR-LINKEDIN](https://linkedin.com/in/YOUR-LINKEDIN)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+> "Don't just learn technologies. Understand how they work together to build real-world systems."
 
-\<br/>\<br/>
+I believe in learning by building, experimenting with new technologies, solving problems, and continuously improving my engineering skills.
 
-💬 Open to collaboration, interesting projects, and engineering opportunities.
+---
 
-⭐ If you find my work interesting, consider following my GitHub!
+## 🤝 Let's Connect
 
-\</div>
+\<p align="center">
+&#x20; \<a href="[https://github.com/Kala1432](https://github.com/Kala1432)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:nirajkumarthakur1432\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/YOUR-LINKEDIN](https://linkedin.com/in/YOUR-LINKEDIN)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:075985,100:020617&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:06b6d4,50:075985,100:020617\&height=120\&section=footer)"/>
+\<p align="center">
+&#x20; 💬 Open to learning, collaborating, building projects, and exploring new opportunities.
+\</p>
 
+---
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0067ff,100:00eaff&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0067ff,100:00eaff\&height=120\&section=footer)"/> \</p>
+
+\<h3 align="center">⭐ Thanks for visiting my GitHub profile!\</h3> \<h4 align="center">Keep Building. Keep Learning. Keep Growing. 🚀\</h4>
