@@ -258,7 +258,7 @@ I enjoy understanding how software works behind the scenes — from API requests
 
 💬 Open to collaboration, interesting projects, and engineering opportunities.
 
-⭐ If you find my work interesting, consider following my GitHub!
+⭐ If you find my work interesting, consider following my GitHub! 
 
 \</div>
 
